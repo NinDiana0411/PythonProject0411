@@ -4,3 +4,5 @@
 # < lebih kecil dari                  10 < 5 # false
 # >= lebih besar atau sama dengan     10 >= 10 # true
 # <= lebih kecil atau sama dengan     10 <= 5 # false
+
+#ubah baru

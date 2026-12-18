@@ -13,3 +13,7 @@ print(barang)
 print(potongan)
 print(" | ".join(potongan)) # Join merubah List/Dictionary menjadi String
 print(barang.startswith("buku"))
+
+#apa saja
+#apa hahaha hhihi
+#A
