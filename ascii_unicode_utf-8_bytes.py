@@ -13,5 +13,3 @@ print(len(data))
 
 # A = nomor unicode 69, dan nilai byte dalam UTF-8 adalah 65
 # é = nomor unicode 233, dan nilai byte dalam UTF-8 adlaah 195, 169
-
-#apapun
