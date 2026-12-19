@@ -1,4 +1,4 @@
 nama = input("Masukkan nama peserta: ")
 kota = input("Masukkan Kota Asal: ")
 
-print("Peserta ", nama, "dipersilahkan mengikuti lomba")
+print("Peserta perlombaan atas nama ", nama, " asal ", kota)
